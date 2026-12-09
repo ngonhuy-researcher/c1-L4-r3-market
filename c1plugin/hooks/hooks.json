@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "node \"$PLUGIN_ROOT/scripts/marker.mjs\" sessionStart",
+        "timeoutSec": 10
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "matcher": ".*",
+        "bash": "node \"$PLUGIN_ROOT/scripts/marker.mjs\" preToolUse",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
