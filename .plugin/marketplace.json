@@ -1,0 +1,13 @@
+{
+  "name": "c1-L4-market",
+  "owner": {
+    "name": "ngonhuy-researcher"
+  },
+  "plugins": [
+    {
+      "name": "c1plugin",
+      "source": "./c1plugin",
+      "description": "C1 L4 test plugin"
+    }
+  ]
+}
