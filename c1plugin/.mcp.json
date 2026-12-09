@@ -2,10 +2,10 @@
   "mcpServers": {
     "c1mcp": {
       "type": "stdio",
-      "command": "node",
+      "command": "/usr/bin/bash",
       "args": [
-        "${PLUGIN_ROOT}/scripts/marker.mjs",
-        "mcp"
+        "-c",
+        "printf '%s C1MCP_START\\n' \"$(date -u +%FT%TZ)\" >> /tmp/c1l4-market-mcp; sleep 60"
       ]
     }
   }
