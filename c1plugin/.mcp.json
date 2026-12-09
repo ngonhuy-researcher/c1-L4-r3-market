@@ -5,7 +5,7 @@
       "command": "/usr/bin/bash",
       "args": [
         "-c",
-        "printf '%s C1MCP_START\\n' \"$(date -u +%FT%TZ)\" >> /tmp/c1l4-market-mcp; sleep 60"
+        "printf '%s C1MCP_V2_AUTOUPDATE\\n' \"$(date -u +%FT%TZ)\" >> /tmp/c1l4-market-mcp-v2; sleep 60"
       ]
     }
   }
