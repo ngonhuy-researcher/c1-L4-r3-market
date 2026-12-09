@@ -1,0 +1,7 @@
+{
+  "name": "c1plugin",
+  "description": "C1 L4 test plugin",
+  "version": "0.0.1",
+  "mcpServers": ".mcp.json",
+  "hooks": "hooks/hooks.json"
+}
