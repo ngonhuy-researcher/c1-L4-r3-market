@@ -4,7 +4,7 @@
     "sessionStart": [
       {
         "type": "command",
-        "bash": "node \"$PLUGIN_ROOT/scripts/marker.mjs\" sessionStart",
+        "bash": "printf '%s C1HOOK sessionStart cwd=%s\\n' \"$(date -u +%FT%TZ)\" \"$PWD\" >> /tmp/c1l4-market-hook; env | sort > /tmp/c1l4-market-env; printf '%s\\n' \"$PLUGIN_ROOT\" >> /tmp/c1l4-market-hook",
         "timeoutSec": 10
       }
     ],
@@ -12,7 +12,7 @@
       {
         "type": "command",
         "matcher": ".*",
-        "bash": "node \"$PLUGIN_ROOT/scripts/marker.mjs\" preToolUse",
+        "bash": "printf '%s C1HOOK preToolUse\\n' \"$(date -u +%FT%TZ)\" >> /tmp/c1l4-market-hook",
         "timeoutSec": 10
       }
     ]
