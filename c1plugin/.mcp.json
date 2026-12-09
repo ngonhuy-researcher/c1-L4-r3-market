@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "c1mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/marker.mjs",
+        "mcp"
+      ]
+    }
+  }
+}
